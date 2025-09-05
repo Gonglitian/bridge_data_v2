@@ -1,3 +1,4 @@
+(Copy from https://github.com/rail-berkeley/bridge_data_v2)
 # Jax BC/RL Implementations for BridgeData V2
 
 This repository provides code for training on [BridgeData V2](https://rail-berkeley.github.io/bridgedata/).
